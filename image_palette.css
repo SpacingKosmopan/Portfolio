@@ -1,0 +1,164 @@
+:root {
+  /* 1. Blizzard */
+  --char1-bg-dark: #1f2336;
+  --char1-primary-teal: #0b8a99;
+  --char1-accent-cyan: #24e2ff;
+  --char1-cape-purple: #6459f5;
+  --char1-highlight-gold: #f7d648;
+
+  --char1-grad-cyber: linear-gradient(
+    135deg,
+    var(--char1-bg-dark) 0%,
+    var(--char1-cape-purple) 55%,
+    var(--char1-accent-cyan) 100%
+  );
+  --char1-grad-neon: linear-gradient(
+    135deg,
+    var(--char1-primary-teal) 0%,
+    var(--char1-accent-cyan) 60%,
+    var(--char1-highlight-gold) 100%
+  );
+
+  /* 2. Raven */
+  --char2-bg-dark: #161821;
+  --char2-primary-forest: #2e5938;
+  --char2-secondary-teal: #236470;
+  --char2-accent-red: #d9383a;
+  --char2-leather-brown: #5c332b;
+
+  --char2-grad-shadow: linear-gradient(
+    135deg,
+    var(--char2-bg-dark) 0%,
+    var(--char2-secondary-teal) 50%,
+    var(--char2-primary-forest) 100%
+  );
+  --char2-grad-crimson: linear-gradient(
+    135deg,
+    var(--char2-bg-dark) 15%,
+    var(--char2-leather-brown) 60%,
+    var(--char2-accent-red) 100%
+  );
+
+  /* 3. Lynx */
+  --char3-bg-void: #0d071a;
+  --char3-primary-violet: #6a5acd;
+  --char3-accent-crimson: #ff2600;
+  --char3-glow-cyan: #6ef7ff;
+  --char3-pastel-peach: #ff9e80;
+
+  --char3-grad-void: linear-gradient(
+    135deg,
+    var(--char3-bg-void) 0%,
+    var(--char3-primary-violet) 55%,
+    var(--char3-glow-cyan) 100%
+  );
+  --char3-grad-spectral: linear-gradient(
+    135deg,
+    var(--char3-accent-crimson) 0%,
+    var(--char3-primary-violet) 50%,
+    var(--char3-pastel-peach) 100%
+  );
+
+  /* Jackie */
+  --char4-bg-dark: #1e1c24;
+  --char4-primary-purple: #6b2d8f;
+  --char4-accent-pink: #ff66e5;
+  --char4-accent-gold: #cfa349;
+  --char4-glow-blue: #38b6ff;
+
+  --char4-grad-blade: linear-gradient(
+    135deg,
+    var(--char4-bg-dark) 0%,
+    var(--char4-primary-purple) 45%,
+    var(--char4-accent-pink) 100%
+  );
+  --char4-grad-royal: linear-gradient(
+    135deg,
+    var(--char4-glow-blue) 0%,
+    var(--char4-primary-purple) 50%,
+    var(--char4-accent-gold) 100%
+  );
+}
+
+/***/
+
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  background-color: #0b0c10;
+  color: #f0f0f5;
+  padding: 40px 20px;
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin-bottom: 32px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.palette-section {
+  background: #14161f;
+  padding: 24px;
+  border-radius: 16px;
+  margin-bottom: 28px;
+  border: 1px solid #232738;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.palette-title {
+  margin: 0 0 18px 0;
+  font-size: 1.25rem;
+  letter-spacing: 0.3px;
+}
+
+.boxes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.gradients {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 14px;
+}
+
+.color-box {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #2a2f45;
+  background: #1a1d29;
+}
+
+.swatch {
+  height: 90px;
+  width: 100%;
+}
+
+.gradient-swatch {
+  height: 110px;
+  width: 100%;
+}
+
+.info {
+  padding: 10px 12px;
+  font-size: 0.85rem;
+}
+
+.var-name {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #ffffff;
+}
+
+.hex-code {
+  font-family: monospace;
+  color: #9ba1b8;
+  font-size: 0.8rem;
+}
